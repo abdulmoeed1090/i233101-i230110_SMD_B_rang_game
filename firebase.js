@@ -19,12 +19,12 @@ import {
 
 // PASTE YOUR OWN VALUES HERE (Firebase console -> Project settings -> Your apps)
 const firebaseConfig = {
-  apiKey: "AIzaSyDqUTJP5fhqglWVbjcoWuiCA_HjocoUGTs",
-  authDomain: "rang-game-1d93c.firebaseapp.com",
-  projectId: "rang-game-1d93c",
-  storageBucket: "rang-game-1d93c.firebasestorage.app",
-  messagingSenderId: "108655812204",
-  appId: "1:108655812204:web:0ad43745b9a8a5d8db0249"
+  apiKey: "--------------",
+  authDomain: "----------",
+  projectId: "---------",
+  storageBucket: "----------",
+  messagingSenderId: "----------",
+  appId: "------------"
 };
 
 const app = initializeApp(firebaseConfig);
